@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: sv\n"
+
+#, fuzzy
+msgid "plugins.generic.submissionNewTab.displayName"
+msgstr "Öppna bidrag i en ny flik"
+
+#, fuzzy
+msgid "plugins.generic.submissionNewTab.description"
+msgstr "Gör det möjligt att öppna varje bidrag i instrumentpanelens listor i en ny webbläsarflik: bidragets ID blir en länk, en ikon för ny flik visas bredvid \"Visa\", och Ctrl/Cmd eller mittenklick på \"Visa\" öppnar en ny flik."
+
+#, fuzzy
+msgid "plugins.generic.submissionNewTab.newTab"
+msgstr "Öppna i en ny flik"

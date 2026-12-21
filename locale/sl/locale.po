@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: sl\n"
+
+#, fuzzy
+msgid "plugins.generic.submissionNewTab.displayName"
+msgstr "Odpiranje prispevkov v novem zavihku"
+
+#, fuzzy
+msgid "plugins.generic.submissionNewTab.description"
+msgstr "Omogoča, da se vsak prispevek s seznamov nadzorne plošče odpre v novem zavihku brskalnika: ID prispevka postane povezava, poleg \"Poglej\" se prikaže ikona novega zavihka, Ctrl/Cmd ali srednji klik na \"Poglej\" pa odpre nov zavihek."
+
+#, fuzzy
+msgid "plugins.generic.submissionNewTab.newTab"
+msgstr "Odpri v novem zavihku"

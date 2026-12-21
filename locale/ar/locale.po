@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: ar\n"
+
+#, fuzzy
+msgid "plugins.generic.submissionNewTab.displayName"
+msgstr "فتح الإرسالات في علامة تبويب جديدة"
+
+#, fuzzy
+msgid "plugins.generic.submissionNewTab.description"
+msgstr "يتيح فتح كل إرسال من قوائم لوحة التحكم في علامة تبويب جديدة في المتصفح: يصبح معرّف الإرسال رابطًا، وتظهر أيقونة علامة تبويب جديدة بجوار \"عرض\"، ويؤدي Ctrl/Cmd أو النقر بالزر الأوسط على \"عرض\" إلى فتح علامة تبويب جديدة."
+
+#, fuzzy
+msgid "plugins.generic.submissionNewTab.newTab"
+msgstr "فتح في علامة تبويب جديدة"

@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: zh_Hans\n"
+
+#, fuzzy
+msgid "plugins.generic.submissionNewTab.displayName"
+msgstr "在新标签页中打开投稿"
+
+#, fuzzy
+msgid "plugins.generic.submissionNewTab.description"
+msgstr "可在浏览器新标签页中打开仪表板列表中的每篇投稿：投稿ID变为链接，“查看”旁出现新标签页图标，按住Ctrl/Cmd或用鼠标中键点击“查看”即可在新标签页中打开。"
+
+#, fuzzy
+msgid "plugins.generic.submissionNewTab.newTab"
+msgstr "在新标签页中打开"

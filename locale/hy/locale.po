@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: hy\n"
+
+#, fuzzy
+msgid "plugins.generic.submissionNewTab.displayName"
+msgstr "Բացել ներկայացումները նոր ներդիրում"
+
+#, fuzzy
+msgid "plugins.generic.submissionNewTab.description"
+msgstr "Թույլ է տալիս վահանակի ցուցակների յուրաքանչյուր ներկայացում բացել դիտարկիչի նոր ներդիրում. ներկայացման ID-ն դառնում է հղում, \"Դիտել\"-ի կողքին հայտնվում է նոր ներդիրի պատկերակ, իսկ Ctrl/Cmd-ը կամ միջին սեղմումը \"Դիտել\"-ի վրա բացում են նոր ներդիր։"
+
+#, fuzzy
+msgid "plugins.generic.submissionNewTab.newTab"
+msgstr "Բացել նոր ներդիրում"

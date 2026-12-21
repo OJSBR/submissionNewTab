@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: el\n"
+
+#, fuzzy
+msgid "plugins.generic.submissionNewTab.displayName"
+msgstr "Άνοιγμα υποβολών σε νέα καρτέλα"
+
+#, fuzzy
+msgid "plugins.generic.submissionNewTab.description"
+msgstr "Επιτρέπει το άνοιγμα κάθε υποβολής από τις λίστες του πίνακα ελέγχου σε νέα καρτέλα του προγράμματος περιήγησης: το αναγνωριστικό της υποβολής γίνεται σύνδεσμος, δίπλα στο \"Προβολή\" εμφανίζεται εικονίδιο νέας καρτέλας, και το Ctrl/Cmd ή το μεσαίο κλικ στο \"Προβολή\" ανοίγουν νέα καρτέλα."
+
+#, fuzzy
+msgid "plugins.generic.submissionNewTab.newTab"
+msgstr "Άνοιγμα σε νέα καρτέλα"

@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: az\n"
+
+#, fuzzy
+msgid "plugins.generic.submissionNewTab.displayName"
+msgstr "Göndərişləri yeni tabda aç"
+
+#, fuzzy
+msgid "plugins.generic.submissionNewTab.description"
+msgstr "İdarə panelinin siyahılarındakı hər göndərişi brauzerin yeni tabında açmağa imkan verir: göndərişin ID-si keçidə çevrilir, \"Bax\" yanında yeni tab nişanı görünür, \"Bax\" üzərində Ctrl/Cmd və ya orta klik yeni tab açır."
+
+#, fuzzy
+msgid "plugins.generic.submissionNewTab.newTab"
+msgstr "Yeni tabda aç"

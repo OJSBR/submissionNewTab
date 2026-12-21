@@ -1,0 +1,17 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: nl\n"
+
+msgid "plugins.generic.submissionNewTab.displayName"
+msgstr "Inzendingen openen in een nieuw tabblad"
+
+msgid "plugins.generic.submissionNewTab.description"
+msgstr "Maakt het mogelijk elke inzending uit de lijsten van het dashboard in een nieuw browsertabblad te openen: de ID van de inzending wordt een link, naast \"Bekijken\" verschijnt een pictogram voor een nieuw tabblad, en Ctrl/Cmd of een middenklik op \"Bekijken\" opent een nieuw tabblad."
+
+msgid "plugins.generic.submissionNewTab.newTab"
+msgstr "Openen in een nieuw tabblad"

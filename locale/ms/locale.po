@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: ms\n"
+
+#, fuzzy
+msgid "plugins.generic.submissionNewTab.displayName"
+msgstr "Buka serahan dalam tab baharu"
+
+#, fuzzy
+msgid "plugins.generic.submissionNewTab.description"
+msgstr "Membolehkan setiap serahan dalam senarai papan pemuka dibuka dalam tab pelayar baharu: ID serahan menjadi pautan, ikon tab baharu muncul di sebelah \"Lihat\", dan Ctrl/Cmd atau klik tengah pada \"Lihat\" membuka tab baharu."
+
+#, fuzzy
+msgid "plugins.generic.submissionNewTab.newTab"
+msgstr "Buka dalam tab baharu"

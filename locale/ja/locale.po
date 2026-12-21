@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: ja\n"
+
+#, fuzzy
+msgid "plugins.generic.submissionNewTab.displayName"
+msgstr "投稿を新しいタブで開く"
+
+#, fuzzy
+msgid "plugins.generic.submissionNewTab.description"
+msgstr "ダッシュボードの一覧にある各投稿をブラウザの新しいタブで開けるようにします。投稿IDがリンクになり、「表示」の横に新しいタブのアイコンが表示され、「表示」をCtrl/Cmdまたは中ボタンでクリックすると新しいタブで開きます。"
+
+#, fuzzy
+msgid "plugins.generic.submissionNewTab.newTab"
+msgstr "新しいタブで開く"

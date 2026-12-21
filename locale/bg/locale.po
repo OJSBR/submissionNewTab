@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: bg\n"
+
+#, fuzzy
+msgid "plugins.generic.submissionNewTab.displayName"
+msgstr "Отваряне на подаванията в нов раздел"
+
+#, fuzzy
+msgid "plugins.generic.submissionNewTab.description"
+msgstr "Позволява всяко подаване от списъците на таблото да се отвори в нов раздел на браузъра: идентификаторът на подаването става връзка, до \"Преглед\" се появява икона за нов раздел, а Ctrl/Cmd или среден бутон върху \"Преглед\" отварят нов раздел."
+
+#, fuzzy
+msgid "plugins.generic.submissionNewTab.newTab"
+msgstr "Отваряне в нов раздел"

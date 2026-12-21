@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: ro\n"
+
+#, fuzzy
+msgid "plugins.generic.submissionNewTab.displayName"
+msgstr "Deschide trimiterile într-o filă nouă"
+
+#, fuzzy
+msgid "plugins.generic.submissionNewTab.description"
+msgstr "Permite deschiderea fiecărei trimiteri din listele panoului de control într-o filă nouă a browserului: ID-ul trimiterii devine link, lângă \"Vizualizare\" apare o pictogramă de filă nouă, iar Ctrl/Cmd sau clic cu butonul din mijloc pe \"Vizualizare\" deschid o filă nouă."
+
+#, fuzzy
+msgid "plugins.generic.submissionNewTab.newTab"
+msgstr "Deschide într-o filă nouă"

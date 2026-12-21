@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: nb_NO\n"
+
+#, fuzzy
+msgid "plugins.generic.submissionNewTab.displayName"
+msgstr "Åpne innsendinger i ny fane"
+
+#, fuzzy
+msgid "plugins.generic.submissionNewTab.description"
+msgstr "Gjør det mulig å åpne hver innsending i listene på dashbordet i en ny nettleserfane: innsendingens ID blir en lenke, et ikon for ny fane vises ved siden av \"Vis\", og Ctrl/Cmd eller midtklikk på \"Vis\" åpner en ny fane."
+
+#, fuzzy
+msgid "plugins.generic.submissionNewTab.newTab"
+msgstr "Åpne i ny fane"

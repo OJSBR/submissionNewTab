@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: mk\n"
+
+#, fuzzy
+msgid "plugins.generic.submissionNewTab.displayName"
+msgstr "Отворање на поднесоците во ново јазиче"
+
+#, fuzzy
+msgid "plugins.generic.submissionNewTab.description"
+msgstr "Овозможува секој поднесок од листите на контролната табла да се отвори во ново јазиче на прелистувачот: ID-то на поднесокот станува врска, покрај \"Прикажи\" се појавува икона за ново јазиче, а Ctrl/Cmd или среден клик на \"Прикажи\" отвораат ново јазиче."
+
+#, fuzzy
+msgid "plugins.generic.submissionNewTab.newTab"
+msgstr "Отвори во ново јазиче"

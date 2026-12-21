@@ -1,0 +1,40 @@
+/**
+ * @file plugins/generic/submissionNewTab/styles/submissionNewTab.css
+ *
+ * Copyright (c) 2026 OJSBR (https://ojsbr.com)
+ * Distributed under the GNU GPL v3. For full terms see the file docs/COPYING.
+ *
+ * Links added to the lists of the dashboard.
+ */
+
+a.submissionNewTab__id {
+	color: inherit;
+	text-decoration: none;
+}
+
+a.submissionNewTab__id:hover,
+a.submissionNewTab__id:focus-visible {
+	color: var(--color-primary, #006798);
+	text-decoration: underline;
+}
+
+a.submissionNewTab__open {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	vertical-align: middle;
+	margin-inline-start: 0.25rem;
+	padding: 0.125rem;
+	border-radius: 0.25rem;
+	color: var(--color-primary, #006798);
+}
+
+a.submissionNewTab__open:hover {
+	color: var(--color-hover, #0082bf);
+}
+
+a.submissionNewTab__open:focus-visible,
+a.submissionNewTab__id:focus-visible {
+	outline: 2px solid var(--color-primary, #006798);
+	outline-offset: 2px;
+}

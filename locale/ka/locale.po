@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: ka\n"
+
+#, fuzzy
+msgid "plugins.generic.submissionNewTab.displayName"
+msgstr "წარდგენების ახალ ჩანართში გახსნა"
+
+#, fuzzy
+msgid "plugins.generic.submissionNewTab.description"
+msgstr "საშუალებას იძლევა, დაფის სიებიდან თითოეული წარდგენა გაიხსნას ბრაუზერის ახალ ჩანართში: წარდგენის ID ხდება ბმული, \"ნახვის\" გვერდით ჩნდება ახალი ჩანართის ხატულა, ხოლო Ctrl/Cmd ან შუა ღილაკით დაწკაპუნება \"ნახვაზე\" ხსნის ახალ ჩანართს."
+
+#, fuzzy
+msgid "plugins.generic.submissionNewTab.newTab"
+msgstr "ახალ ჩანართში გახსნა"

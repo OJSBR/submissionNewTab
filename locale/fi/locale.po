@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: fi\n"
+
+#, fuzzy
+msgid "plugins.generic.submissionNewTab.displayName"
+msgstr "Avaa käsikirjoitukset uudessa välilehdessä"
+
+#, fuzzy
+msgid "plugins.generic.submissionNewTab.description"
+msgstr "Mahdollistaa jokaisen hallintapaneelin luetteloiden käsikirjoituksen avaamisen selaimen uudessa välilehdessä: käsikirjoituksen tunnisteesta tulee linkki, \"Näytä\"-painikkeen viereen ilmestyy uuden välilehden kuvake, ja Ctrl/Cmd tai keskiklikkaus \"Näytä\"-painikkeessa avaa uuden välilehden."
+
+#, fuzzy
+msgid "plugins.generic.submissionNewTab.newTab"
+msgstr "Avaa uudessa välilehdessä"

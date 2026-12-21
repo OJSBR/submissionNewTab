@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: tr\n"
+
+#, fuzzy
+msgid "plugins.generic.submissionNewTab.displayName"
+msgstr "Gönderileri yeni sekmede aç"
+
+#, fuzzy
+msgid "plugins.generic.submissionNewTab.description"
+msgstr "Pano listelerindeki her gönderinin tarayıcıda yeni bir sekmede açılmasını sağlar: gönderi kimliği bağlantıya dönüşür, \"Görüntüle\" yanında yeni sekme simgesi görünür ve \"Görüntüle\" üzerinde Ctrl/Cmd ya da orta tıklama yeni bir sekme açar."
+
+#, fuzzy
+msgid "plugins.generic.submissionNewTab.newTab"
+msgstr "Yeni sekmede aç"

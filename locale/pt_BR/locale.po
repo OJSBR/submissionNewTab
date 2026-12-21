@@ -1,0 +1,17 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: pt_BR\n"
+
+msgid "plugins.generic.submissionNewTab.displayName"
+msgstr "Abrir submissões em nova aba"
+
+msgid "plugins.generic.submissionNewTab.description"
+msgstr "Permite abrir cada submissão das listas do painel numa nova aba do navegador: o ID da submissão vira um link, um ícone de nova aba aparece ao lado de \"Visualizar\", e Ctrl/Cmd ou o botão do meio do mouse em \"Visualizar\" abrem uma nova aba."
+
+msgid "plugins.generic.submissionNewTab.newTab"
+msgstr "Abrir em nova aba"

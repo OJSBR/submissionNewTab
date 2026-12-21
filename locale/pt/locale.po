@@ -1,0 +1,17 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: pt\n"
+
+msgid "plugins.generic.submissionNewTab.displayName"
+msgstr "Abrir submissões num novo separador"
+
+msgid "plugins.generic.submissionNewTab.description"
+msgstr "Permite abrir cada submissão das listas do painel num novo separador do navegador: o ID da submissão passa a ser uma ligação, um ícone de novo separador aparece junto a \"Ver\", e Ctrl/Cmd ou o botão do meio do rato em \"Ver\" abrem um novo separador."
+
+msgid "plugins.generic.submissionNewTab.newTab"
+msgstr "Abrir num novo separador"
