@@ -2,6 +2,8 @@
 
 ![Version](https://img.shields.io/badge/version-5.0.0.0-blue) ![OJS](https://img.shields.io/badge/OJS-3.5-green) ![OMP](https://img.shields.io/badge/OMP-3.5-green)
 
+**⬇️ Install package:** [OJS / OMP 3.5](https://github.com/OJSBR/submissionNewTab/releases/download/5.0.0.0/submissionNewTab-5.0.0.0.tar.gz) — or browse all [Releases](../../releases).
+
 Lets each submission of the dashboard lists be opened in a new browser tab, as the submission lists allowed up to OJS 3.4. It relies only on the address the dashboard of the [Public Knowledge Project](https://pkp.sfu.ca) itself uses to open a submission (the one in the emails of the core).
 
 [Português](#português)
@@ -81,6 +83,8 @@ Até o 3.4 cada submissão das listas era um link: os editores abriam várias su
 Um pacote só para OJS e OMP, que usam o mesmo painel. Testado no OJS 3.5.0-7 e no OMP 3.5.0-7.
 
 ### Instalação
+
+Pacote para instalar: [OJS e OMP 3.5](https://github.com/OJSBR/submissionNewTab/releases/download/5.0.0.0/submissionNewTab-5.0.0.0.tar.gz).
 
 Envie o pacote da versão em Configurações > Website > Plugins > Enviar novo plugin, ou extraia em `plugins/generic/submissionNewTab` e rode `php lib/pkp/tools/installPluginVersion.php plugins/generic/submissionNewTab/version.xml`. Depois ative "Abrir submissões em nova aba" na revista ou na editora.
 
