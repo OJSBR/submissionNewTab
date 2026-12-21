@@ -42,10 +42,8 @@ class SubmissionNewTabPlugin extends GenericPlugin
      * @param string $category
      * @param string $path
      * @param ?int $mainContextId
-     *
-     * @return bool
      */
-    public function register($category, $path, $mainContextId = null)
+    public function register($category, $path, $mainContextId = null): bool
     {
         $success = parent::register($category, $path, $mainContextId);
         if (Application::isUnderMaintenance()) {
@@ -59,20 +57,16 @@ class SubmissionNewTabPlugin extends GenericPlugin
 
     /**
      * The name of the plugin in the list of plugins.
-     *
-     * @return string
      */
-    public function getDisplayName()
+    public function getDisplayName(): string
     {
         return __('plugins.generic.submissionNewTab.displayName');
     }
 
     /**
      * The description of the plugin in the list of plugins.
-     *
-     * @return string
      */
-    public function getDescription()
+    public function getDescription(): string
     {
         return __('plugins.generic.submissionNewTab.description');
     }
