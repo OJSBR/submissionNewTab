@@ -18,6 +18,11 @@ a.submissionNewTab__id:focus-visible {
 	text-decoration: underline;
 }
 
+/* "View" and the icon stay on one line. */
+td:has(> a.submissionNewTab__open) {
+	white-space: nowrap;
+}
+
 a.submissionNewTab__open {
 	display: inline-flex;
 	align-items: center;
